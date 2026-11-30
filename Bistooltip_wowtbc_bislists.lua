@@ -93,16 +93,16 @@ Bistooltip_wowtbc_bislists["Druid"]["Feral DPS"]["P1"][13] = { ["slot_name"] = "
 Bistooltip_wowtbc_bislists["Druid"]["Feral DPS"]["P1"][14] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 272427, [2] = 220606, [3] = 22397, [4] = -1, [5] = -1, [6] = -1 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"] = {};
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15400 } }, [1] = 13404, [2] = 272515, [3] = 226801, [4] = 252485, [5] = 287019, [6] = 272471 }
+Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15391 } }, [1] = 13404, [2] = 272515, [3] = 226801, [4] = 252485, [5] = 287019, [6] = 272471 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249019 } }, [1] = 275736, [2] = 19491, [3] = 277202, [4] = 284097, [5] = 22150, [6] = 20695 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 226798, [2] = 20059, [3] = 272516, [4] = 19058, [5] = 271955, [6] = 272469 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20015 } }, [1] = 272415, [2] = 18413, [3] = 12551, [4] = 13397, [5] = 18689, [6] = 272589 }
-Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226804, [2] = 272514, [3] = 13378, [4] = 15064, [5] = 280016, [6] = 272472 }
+Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 19057 } }, [1] = 226804, [2] = 272514, [3] = 13378, [4] = 15064, [5] = 280016, [6] = 272472 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20011 } }, [1] = 226796, [2] = 272518, [3] = 19587, [4] = 252541, [5] = 18726, [6] = 272582 }
-Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226802, [2] = 272520, [3] = 271948, [4] = 252549, [5] = 272614, [6] = 19049 }
+Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 19057 } }, [1] = 226802, [2] = 272520, [3] = 271948, [4] = 252549, [5] = 272614, [6] = 19049 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 287040, [2] = 272521, [3] = 226797, [4] = 252475, [5] = 13252, [6] = 20045 }
-Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226799, [2] = 22740, [3] = 272517, [4] = 11821, [5] = 272470, [6] = 15065 }
-Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226803, [2] = 272519, [3] = 20052, [4] = 14641, [5] = 252470, [6] = 22472 }
+Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15391 } }, [1] = 226799, [2] = 22740, [3] = 272517, [4] = 11821, [5] = 272470, [6] = 15065 }
+Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 19057 } }, [1] = 226803, [2] = 272519, [3] = 20052, [4] = 14641, [5] = 252470, [6] = 22472 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 15855, [2] = 12544, [3] = 13373, [4] = 11669, [5] = 2246, [6] = 272409 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 272437, [2] = 10418, [3] = 19289, [4] = 272440, [5] = 20071, [6] = 14557 }
 Bistooltip_wowtbc_bislists["Druid"]["Feral Tank"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 27837 } }, [1] = 18531, [2] = 272601, [3] = 280059, [4] = 19323, [5] = 281588, [6] = 19106 }
@@ -126,7 +126,7 @@ Bistooltip_wowtbc_bislists["Druid"]["Restoration"]["P1"][14] = { ["slot_name"] =
 Bistooltip_wowtbc_bislists["Druid"]["Restoration"]["P1"][15] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 22398, [2] = 249396, [3] = 272429, [4] = -1, [5] = -1, [6] = -1 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"] = {};
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15402 } }, [1] = 252605, [2] = 18421, [3] = 226887, [4] = 272531, [5] = 280019, [6] = 2245 }
+Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22840 } }, [1] = 252605, [2] = 18421, [3] = 226887, [4] = 272531, [5] = 280019, [6] = 2245 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249059 } }, [1] = 15411, [2] = 19491, [3] = 18381, [4] = 19534, [5] = 13089, [6] = 22340 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 16708, [2] = 271956, [3] = 20059, [4] = 18742, [5] = 13116, [6] = 18686 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1219587 } }, [1] = 13340, [2] = 18511, [3] = 20073, [4] = 22269, [5] = 18496, [6] = 12552 }
@@ -134,7 +134,7 @@ Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][5] = { ["slot_name"]
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1248599 } }, [1] = 226885, [2] = 19587, [3] = 18375, [4] = 270125, [5] = 13120, [6] = 16681 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20012 } }, [1] = 15063, [2] = 13963, [3] = 18349, [4] = 271948, [5] = 21278, [6] = 226883 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 22232, [2] = 272397, [3] = 18393, [4] = 20190, [5] = 20043, [6] = 226888 }
-Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15402 } }, [1] = 15062, [2] = 22673, [3] = 18736, [4] = 17754, [5] = 12963, [6] = 12903 }
+Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22840 } }, [1] = 15062, [2] = 22673, [3] = 18736, [4] = 17754, [5] = 12963, [6] = 12903 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20023 } }, [1] = 226881, [2] = 13967, [3] = 272771, [4] = 18506, [5] = 16711, [6] = 280078 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 18500, [3] = 17713, [4] = 18314, [5] = 260217, [6] = 13098 }
 Bistooltip_wowtbc_bislists["Hunter"]["Beast mastery"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 13965, [2] = 272437, [3] = 280071, [4] = 280065, [5] = 260205, [6] = 10455 }
@@ -225,7 +225,7 @@ Bistooltip_wowtbc_bislists["Mage"]["Frost"]["P1"][14] = { ["slot_name"] = "Off h
 Bistooltip_wowtbc_bislists["Mage"]["Frost"]["P1"][15] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 19108, [2] = 13938, [3] = 249385, [4] = 18761, [5] = 22408, [6] = 7514 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"] = {};
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15404 } }, [1] = 226981, [2] = 252561, [3] = 21517, [4] = 18490, [5] = 18807, [6] = 260212 }
+Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15340 } }, [1] = 226981, [2] = 252561, [3] = 21517, [4] = 18490, [5] = 18807, [6] = 260212 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249058 } }, [1] = 18317, [2] = 1443, [3] = 13141, [4] = 14558, [5] = 22327, [6] = 12929 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 18720, [2] = 19050, [3] = 271957, [4] = 16718, [5] = 15067, [6] = 273334 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { }, [1] = 18510, [2] = 18496, [3] = 279892, [4] = 18389, [5] = 18743, [6] = 272413 }
@@ -233,7 +233,7 @@ Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][5] = { ["slot_name"] = "Ches
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 23802 } }, [1] = 226977, [2] = 13969, [3] = 18741, [4] = 13208, [5] = 18525, [6] = 19595 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 226982, [2] = 271945, [3] = 12554, [4] = 18387, [5] = 18369, [6] = 18367 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 18405, [2] = 280011, [3] = 226978, [4] = 18327, [5] = 20044, [6] = 19047 }
-Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15404 } }, [1] = 250600, [2] = 22676, [3] = 18386, [4] = 12945, [5] = 18390, [6] = 273333 }
+Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15340 } }, [1] = 250600, [2] = 22676, [3] = 18386, [4] = 12945, [5] = 18390, [6] = 273333 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20024 } }, [1] = 226983, [2] = 15802, [3] = 13282, [4] = 273330, [5] = 18507, [6] = 22247 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 22326, [2] = 22334, [3] = 18395, [4] = 13178, [5] = 22433, [6] = 16058 }
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 18371, [2] = 13503, [3] = 11832, [4] = 11819, [5] = 13968, [6] = 249473 }
@@ -242,16 +242,16 @@ Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][14] = { ["slot_name"] = "Off
 Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][15] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 272436, [2] = 228175, [3] = 23201, [4] = 23203, [5] = 22400, [6] = -1 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"] = {};
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22844 } }, [1] = 250599, [2] = 272783, [3] = 22411, [4] = 250597, [5] = 226989, [6] = 273332 }
+Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15389 } }, [1] = 250599, [2] = 272783, [3] = 22411, [4] = 250597, [5] = 226989, [6] = 273332 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249057 } }, [1] = 22403, [2] = 275736, [3] = 284097, [4] = 22150, [5] = 19426, [6] = 22340 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 226987, [2] = 271957, [3] = 272785, [4] = 14552, [5] = 20057, [6] = 16733 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1219587 } }, [1] = 272411, [2] = 272415, [3] = 272414, [4] = 280045, [5] = 3475, [6] = 18511 }
-Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226992, [2] = 272782, [3] = 12895, [4] = 273331, [5] = 250595, [6] = 18312 }
+Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20025 } }, [1] = 226992, [2] = 272782, [3] = 12895, [4] = 273331, [5] = 250595, [6] = 18312 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1220624 } }, [1] = 226985, [2] = 19578, [3] = 273327, [4] = 272778, [5] = 13951, [6] = 250583 }
-Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226990, [2] = 272780, [3] = 273329, [4] = 12639, [5] = 250553, [6] = 272719 }
+Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 226990, [2] = 272780, [3] = 273329, [4] = 12639, [5] = 250553, [6] = 272719 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 13142, [2] = 272405, [3] = 272404, [4] = 250573, [5] = 272779, [6] = 273328 }
-Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226988, [2] = 22753, [3] = 272784, [4] = 14554, [5] = 250598, [6] = 273333 }
-Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226991, [2] = 272781, [3] = 273330, [4] = 20048, [5] = 250563, [6] = 13381 }
+Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15389 } }, [1] = 226988, [2] = 22753, [3] = 272784, [4] = 14554, [5] = 250598, [6] = 273333 }
+Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 226991, [2] = 272781, [3] = 273330, [4] = 20048, [5] = 250563, [6] = 13381 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 272408, [3] = 22433, [4] = 280015, [5] = 272406, [6] = 17713 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 272437, [2] = 272438, [3] = 20512, [4] = 12930, [5] = 270225, [6] = 270276 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20034 } }, [1] = 22383, [2] = 2243, [3] = 22332, [4] = 871, [5] = 22322, [6] = 272684 }
@@ -394,7 +394,7 @@ Bistooltip_wowtbc_bislists["Shaman"]["Elemental"]["P1"][14] = { ["slot_name"] = 
 Bistooltip_wowtbc_bislists["Shaman"]["Elemental"]["P1"][15] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 23199, [2] = 228176, [3] = 22395, [4] = 272433, [5] = -1, [6] = -1 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"] = {};
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15397 } }, [1] = 227021, [2] = 252605, [3] = 20134, [4] = 284086, [5] = 12587, [6] = 13404 }
+Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22840 } }, [1] = 227021, [2] = 252605, [3] = 20134, [4] = 284086, [5] = 12587, [6] = 13404 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249019 } }, [1] = 15411, [2] = 22403, [3] = 12103, [4] = 18317, [5] = 22150, [6] = 19491 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 227019, [2] = 19050, [3] = 18720, [4] = 14503, [5] = 13374, [6] = 271956 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1219587 } }, [1] = 272411, [2] = 18496, [3] = 272414, [4] = 272578, [5] = 13340, [6] = 20068 }
@@ -402,7 +402,7 @@ Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][5] = { ["slot_name"] =
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20010 } }, [1] = 227017, [2] = 19587, [3] = 16714, [4] = 12966, [5] = 13211, [6] = 20481 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20013 } }, [1] = 227022, [2] = 20133, [3] = 14615, [4] = 21278, [5] = 18368, [6] = 15063 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 227018, [2] = 18405, [3] = 20043, [4] = 18393, [5] = 19044, [6] = 13956 }
-Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15397 } }, [1] = 252606, [2] = 22748, [3] = 12963, [4] = 15065, [5] = 15062, [6] = 18524 }
+Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22840 } }, [1] = 252606, [2] = 22748, [3] = 12963, [4] = 15065, [5] = 15062, [6] = 18524 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20023 } }, [1] = 14616, [2] = 273336, [3] = 22231, [4] = 13967, [5] = 22240, [6] = 272538 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 12548, [3] = 18314, [4] = 272408, [5] = 17713, [6] = 22433 }
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 22321, [2] = 19289, [3] = 260205, [4] = 11815, [5] = 19120, [6] = 270275 }
@@ -410,7 +410,7 @@ Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][13] = { ["slot_name"] 
 Bistooltip_wowtbc_bislists["Shaman"]["Enhancement"]["P1"][14] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 272432, [2] = 22395, [3] = 23199, [4] = 272433, [5] = 228176, [6] = -1 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"] = {};
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15404 } }, [1] = 252561, [2] = 227013, [3] = 260212, [4] = 18490, [5] = 16693, [6] = 21517 }
+Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15340 } }, [1] = 252561, [2] = 227013, [3] = 260212, [4] = 18490, [5] = 16693, [6] = 21517 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249058 } }, [1] = 18317, [2] = 1443, [3] = 14558, [4] = 18723, [5] = 22327, [6] = 13141 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 227011, [2] = 18720, [3] = 272957, [4] = 19050, [5] = 16718, [6] = 15067 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { }, [1] = 18510, [2] = 18389, [3] = 272413, [4] = 279892, [5] = 18496, [6] = 15421 }
@@ -418,7 +418,7 @@ Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][5] = { ["slot_name"] =
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 23802 } }, [1] = 227009, [2] = 13969, [3] = 13208, [4] = 18525, [5] = 19595, [6] = 12626 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 227014, [2] = 271945, [3] = 12554, [4] = 18527, [5] = 18409, [6] = 252587 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 227010, [2] = 18405, [3] = 14553, [4] = 19047, [5] = 18391, [6] = 18327 }
-Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15404 } }, [1] = 12945, [2] = 252486, [3] = 18386, [4] = 227012, [5] = 273350, [6] = 16694 }
+Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15340 } }, [1] = 12945, [2] = 252486, [3] = 18386, [4] = 227012, [5] = 273350, [6] = 16694 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 227015, [2] = 13282, [3] = 15802, [4] = 18507, [5] = 22247, [6] = 273344 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 22334, [2] = 18395, [3] = 275738, [4] = 276073, [5] = 272407, [6] = 13178 }
 Bistooltip_wowtbc_bislists["Shaman"]["Restoration"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 11832, [2] = 13503, [3] = 11819, [4] = 18371, [5] = 249473, [6] = 19288 }
@@ -494,7 +494,7 @@ Bistooltip_wowtbc_bislists["Warrior"]["Arms"]["P1"][13] = { ["slot_name"] = "Wea
 Bistooltip_wowtbc_bislists["Warrior"]["Arms"]["P1"][14] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 19107, [2] = 272594, [3] = 2100, [4] = 280083, [5] = 287070, [6] = 12653 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"] = {};
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15397 } }, [1] = 12640, [2] = 20521, [3] = 284086, [4] = 12587, [5] = 13404, [6] = 11735 }
+Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22840 } }, [1] = 12640, [2] = 20521, [3] = 284086, [4] = 12587, [5] = 13404, [6] = 11735 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249019 } }, [1] = 15411, [2] = 19491, [3] = 277202, [4] = 22150, [5] = 13089, [6] = 22340 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 22241, [2] = 271956, [3] = 20057, [4] = 272509, [5] = 14503, [6] = 12927 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1219587 } }, [1] = 13340, [2] = 20068, [3] = 272414, [4] = 11626, [5] = 22337, [6] = 18496 }
@@ -502,7 +502,7 @@ Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][5] = { ["slot_name"] = "Ches
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20010 } }, [1] = 12936, [2] = 19587, [3] = 13400, [4] = 18375, [5] = 280061, [6] = 280010 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20013 } }, [1] = 15063, [2] = 271940, [3] = 272793, [4] = 226861, [5] = 19049, [6] = 272478 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 272403, [2] = 19044, [3] = 20041, [4] = 13959, [5] = 18393, [6] = 272512 }
-Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15397 } }, [1] = 15062, [2] = 22651, [3] = 22748, [4] = 14554, [5] = 15065, [6] = 12963 }
+Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22840 } }, [1] = 15062, [2] = 22651, [3] = 22748, [4] = 14554, [5] = 15065, [6] = 12963 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20023 } }, [1] = 226857, [2] = 287033, [3] = 14616, [4] = 13967, [5] = 20181, [6] = 12555 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 272408, [3] = 12548, [4] = 19510, [5] = 13098, [6] = 17713 }
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 22321, [2] = 19289, [3] = 11815, [4] = 260205, [5] = 280065, [6] = 18537 }
@@ -511,16 +511,16 @@ Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][14] = { ["slot_name"] = "Off
 Bistooltip_wowtbc_bislists["Warrior"]["Fury"]["P1"][15] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 19107, [2] = 272594, [3] = 2100, [4] = 280083, [5] = 287070, [6] = 280020 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"] = {};
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"] = {};
-Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15400 } }, [1] = 226869, [2] = 272507, [3] = 16731, [4] = 12620, [5] = 276071, [6] = 22411 }
+Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15389 } }, [1] = 226869, [2] = 272507, [3] = 16731, [4] = 12620, [5] = 276071, [6] = 22411 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249059 } }, [1] = 275736, [2] = 19491, [3] = 277202, [4] = 284097, [5] = 22150, [6] = 12103 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 226867, [2] = 20057, [3] = 271959, [4] = 272509, [5] = 16733, [6] = 13166 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20015 } }, [1] = 272415, [2] = 272414, [3] = 13397, [4] = 18511, [5] = 276737, [6] = 20068 }
-Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 12895, [2] = 272506, [3] = 226872, [4] = 15413, [5] = 16730, [6] = 12618 }
+Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20026 } }, [1] = 12895, [2] = 272506, [3] = 226872, [4] = 15413, [5] = 16730, [6] = 12618 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20011 } }, [1] = 226865, [2] = 272511, [3] = 19578, [4] = 13951, [5] = 18754, [6] = 16735 }
-Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226870, [2] = 272513, [3] = 271940, [4] = 272478, [5] = 12639, [6] = 14525 }
+Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 19057 } }, [1] = 226870, [2] = 272513, [3] = 271940, [4] = 272478, [5] = 12639, [6] = 14525 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 13142, [2] = 272512, [3] = 272403, [4] = 226866, [5] = 13502, [6] = 273324 }
-Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226868, [2] = 272508, [3] = 22651, [4] = 13498, [5] = 14554, [6] = 16732 }
-Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1306907 } }, [1] = 226871, [2] = 272510, [3] = 287033, [4] = 13259, [5] = 272477, [6] = 20048 }
+Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15389 } }, [1] = 226868, [2] = 272508, [3] = 22651, [4] = 13498, [5] = 14554, [6] = 16732 }
+Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 19057 } }, [1] = 226871, [2] = 272510, [3] = 287033, [4] = 13259, [5] = 272477, [6] = 20048 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 2246, [3] = 13373, [4] = 280015, [5] = 17713, [6] = 20721 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 272437, [2] = 14557, [3] = 20071, [4] = 271903, [5] = 271906, [6] = 280074 }
 Bistooltip_wowtbc_bislists["Warrior"]["Protection"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20034 } }, [1] = 22384, [2] = 272597, [3] = 272091, [4] = 271936, [5] = 11684, [6] = 13006 }
