@@ -243,10 +243,10 @@ Bistooltip_wowtbc_bislists["Paladin"]["Holy"]["P1"][15] = { ["slot_name"] = "Ran
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"] = {};
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"] = {};
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15389 } }, [1] = 226989, [2] = 272783, [3] = 226976, [4] = 250597, [5] = 272743, [6] = 250599 }
-Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249057 } }, [1] = 275736, [2] = 19426, [3] = 22403, [4] = 284097, [5] = 22150, [6] = 12929 }
+Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249057 } }, [1] = 275736, [2] = 19426, [3] = 22403, [4] = 284097, [5] = 22150, [6] = 23125 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 226969, [2] = 272785, [3] = 271957, [4] = 226987, [5] = 272745, [6] = 20057 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20015 } }, [1] = 272415, [2] = 272411, [3] = 272414, [4] = 280045, [5] = 13397, [6] = 19085 }
-Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 226992, [2] = 226973, [3] = 250595, [4] = 15413, [5] = 18312, [6] = 12618 }
+Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 226992, [2] = 250595, [3] = 15413, [4] = 18312, [5] = 12618, [6] = 226973 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1220624 } }, [1] = 226985, [2] = 226970, [3] = 226977, [4] = 273327, [5] = 280010, [6] = 13951 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 250553, [2] = 272780, [3] = 273329, [4] = 12639, [5] = 18383, [6] = 272719 }
 Bistooltip_wowtbc_bislists["Paladin"]["Protection"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 272405, [2] = 272404, [3] = 273328, [4] = 272779, [5] = 13142, [6] = 250573 }
