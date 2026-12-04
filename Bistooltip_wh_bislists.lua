@@ -87,7 +87,7 @@ Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][7] = { ["slot_name"] = "Hands
 Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 272396, [2] = 19044, [3] = 13252, [4] = 252474, [5] = 10259, [6] = -1 }
 Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15402 }, [2] = { ["type"] = "none", ["id"] = 0 }, [3] = { ["type"] = "spell", ["id"] = 1254772 } }, [1] = 15065, [2] = 22740, [3] = 18736, [4] = 10152, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20023 }, [2] = { ["type"] = "none", ["id"] = 0 }, [3] = { ["type"] = "spell", ["id"] = 1254772 } }, [1] = 12553, [2] = 15435, [3] = 18506, [4] = 12470, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 272408, [3] = 19514, [4] = 12017, [5] = 20721, [6] = 22255 }
+Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 272408, [3] = 19514, [4] = 12017, [5] = 22255, [6] = 2246 }
 Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 13965, [2] = 280065, [3] = 280071, [4] = 22321, [5] = 18537, [6] = 270275 }
 Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20034 } }, [1] = 19323, [2] = 250619, [3] = 19106, [4] = 18420, [5] = 279910, [6] = -1 }
 Bistooltip_wh_bislists["Druid"]["Feral DPS"]["P1"][14] = { ["slot_name"] = "Relic", ["enhs"] = { }, [1] = 220606, [2] = 22397, [3] = 272427, [4] = -1, [5] = -1, [6] = -1 }
@@ -104,8 +104,8 @@ Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][8] = { ["slot_name"] = "Wais
 Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 19057 } }, [1] = 226799, [2] = 22741, [3] = 15065, [4] = -1, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 19057 } }, [1] = 226803, [2] = 252470, [3] = 22472, [4] = -1, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 15855, [2] = 260216, [3] = 12544, [4] = 13373, [5] = 11669, [6] = 19325 }
-Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 272437, [2] = 20072, [3] = 10418, [4] = 13966, [5] = 270275, [6] = -1 }
-Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20034 } }, [1] = 9449, [2] = 18531, [3] = 280059, [4] = 19323, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 272437, [2] = 20072, [3] = 10418, [4] = 13966, [5] = 18370, [6] = 14557 }
+Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20034 } }, [1] = 9449, [2] = 18531, [3] = 11809, [4] = 280059, [5] = 19323, [6] = -1 }
 Bistooltip_wh_bislists["Druid"]["Feral Tank"]["P1"][14] = { ["slot_name"] = "Relic", ["enhs"] = { }, [1] = 23198, [2] = 272428, [3] = -1, [4] = -1, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Druid"]["Restoration"] = {};
 Bistooltip_wh_bislists["Druid"]["Restoration"]["P1"] = {};
@@ -489,7 +489,7 @@ Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][7] = { ["slot_name"] = "Hands", 
 Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 272403, [2] = 20041, [3] = 13142, [4] = 13959, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22840 } }, [1] = 15062, [2] = 22672, [3] = 226859, [4] = 280024, [5] = 12963, [6] = -1 }
 Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1328948 } }, [1] = 21995, [2] = 272477, [3] = 14616, [4] = 287033, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 272408, [3] = 12548, [4] = 13098, [5] = 2246, [6] = 22255 }
+Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 19325, [2] = 272408, [3] = 12548, [4] = 17713, [5] = 13098, [6] = 2246 }
 Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 22321, [2] = 13965, [3] = 11815, [4] = 19289, [5] = 13209, [6] = 13382 }
 Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20034 } }, [1] = 647, [2] = 12592, [3] = 13505, [4] = 19323, [5] = 1263, [6] = 18520 }
 Bistooltip_wh_bislists["Warrior"]["Arms"]["P1"][14] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 19107, [2] = 18323, [3] = 280020, [4] = 280083, [5] = 16996, [6] = 2100 }
