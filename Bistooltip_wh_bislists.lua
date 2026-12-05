@@ -179,7 +179,7 @@ Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][1] = { ["slot_name"] = "Head", ["
 Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249057 } }, [1] = 22403, [2] = 12103, [3] = 279833, [4] = 20037, [5] = 22149, [6] = -1 }
 Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 226936, [2] = 19050, [3] = 18681, [4] = 13374, [5] = 22412, [6] = 17732 }
 Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { }, [1] = 272411, [2] = 11623, [3] = 15421, [4] = -1, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 14152, [2] = 280057, [3] = 13314, [4] = 22069, [5] = 18385, [6] = 16688 }
+Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 14152, [2] = 280057, [3] = 13314, [4] = 226932, [5] = 18385, [6] = 16688 }
 Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1220624 } }, [1] = 226929, [2] = 19595, [3] = 18497, [4] = 11962, [5] = 254123, [6] = 16683 }
 Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 226930, [2] = 14146, [3] = 13253, [4] = 287018, [5] = 13863, [6] = 16684 }
 Bistooltip_wh_bislists["Mage"]["Arcane"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 18405, [2] = 11662, [3] = 272393, [4] = 226934, [5] = 19094, [6] = 16685 }
