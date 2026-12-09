@@ -227,20 +227,20 @@ Bistooltip_wh_bislists["Mage"]["Frost"]["P1"][15] = { ["slot_name"] = "Ranged", 
 Bistooltip_wh_bislists["Paladin"]["Holy"] = {};
 Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"] = {};
 Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22844 } }, [1] = 252561, [2] = 226981, [3] = 260212, [4] = 12960, [5] = 18490, [6] = 276434 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249058 } }, [1] = 18723, [2] = 13960, [3] = 13141, [4] = 22149, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22599 } }, [1] = 272855, [2] = 15061, [3] = 226979, [4] = 14548, [5] = 22405, [6] = -1 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20014 } }, [1] = 272413, [2] = 19526, [3] = 18389, [4] = 276072, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20028 } }, [1] = 280027, [2] = 13346, [3] = 226984, [4] = 280013, [5] = 276399, [6] = -1 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 23802 } }, [1] = 13969, [2] = 18525, [3] = 16722, [4] = -1, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 273363, [2] = 226982, [3] = 18527, [4] = 13244, [5] = 280028, [6] = 13184 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 14553, [2] = 18327, [3] = 18391, [4] = 18702, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249058 } }, [1] = 18723, [2] = 1443, [3] = 13960, [4] = 13141, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 272855, [2] = 226979, [3] = 272107, [4] = 12625, [5] = 15061, [6] = 16695 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20014 } }, [1] = 18510, [2] = 272413, [3] = 19526, [4] = 18389, [5] = 276072, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20028 } }, [1] = 250601, [2] = 280027, [3] = 13346, [4] = 226984, [5] = 280013, [6] = 276399 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 23802 } }, [1] = 13969, [2] = 226977, [3] = 18525, [4] = 276884, [5] = 13958, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 273363, [2] = 18527, [3] = 226982, [4] = 13244, [5] = 13184, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 14553, [2] = 226978, [3] = 272405, [4] = 18327, [5] = 18391, [6] = 18702 }
 Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22844 } }, [1] = 250600, [2] = 18386, [3] = 18682, [4] = 226980, [5] = 18390, [6] = 14522 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20024 } }, [1] = 13954, [2] = 226983, [3] = 18507, [4] = 13282, [5] = 22247, [6] = 16725 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 22334, [2] = 16058, [3] = 272407, [4] = -1, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 13954, [2] = 226983, [3] = 18507, [4] = 13282, [5] = 22247, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 16058, [2] = 22334, [3] = 272407, [4] = 13178, [5] = 275740, [6] = -1 }
 Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 272439, [2] = 18472, [3] = 11819, [4] = 11832, [5] = 249473, [6] = 12930 }
 Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1248636 } }, [1] = 18717, [2] = 276404, [3] = 22333, [4] = 276069, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][14] = { ["slot_name"] = "Off hand", ["enhs"] = { }, [1] = 19312, [2] = 18523, [3] = 276879, [4] = 276754, [5] = 14528, [6] = -1 }
-Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][15] = { ["slot_name"] = "Relic", ["enhs"] = { }, [1] = 272436, [2] = 23201, [3] = -1, [4] = -1, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][14] = { ["slot_name"] = "Off hand", ["enhs"] = { }, [1] = 19312, [2] = 15805, [3] = 11928, [4] = 18523, [5] = 276879, [6] = 276754 }
+Bistooltip_wh_bislists["Paladin"]["Holy"]["P1"][15] = { ["slot_name"] = "Relic", ["enhs"] = { }, [1] = 272436, [2] = 228175, [3] = 23201, [4] = -1, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Paladin"]["Protection"] = {};
 Bistooltip_wh_bislists["Paladin"]["Protection"]["P1"] = {};
 Bistooltip_wh_bislists["Paladin"]["Protection"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15389 }, [2] = { ["type"] = "none", ["id"] = 0 }, [3] = { ["type"] = "spell", ["id"] = 22844 } }, [1] = 250599, [2] = 250597, [3] = 226989, [4] = 272743, [5] = 276071, [6] = 12952 }
@@ -293,16 +293,16 @@ Bistooltip_wh_bislists["Priest"]["Discipline"]["P1"][14] = { ["slot_name"] = "Of
 Bistooltip_wh_bislists["Priest"]["Discipline"]["P1"][15] = { ["slot_name"] = "Ranged", ["enhs"] = { }, [1] = 22254, [2] = 18761, [3] = 249385, [4] = -1, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"] = {};
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"] = {};
-Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 22844 } }, [1] = 226947, [2] = 260212, [3] = 14140, [4] = 16693, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][1] = { ["slot_name"] = "Head", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15404 } }, [1] = 226947, [2] = 260212, [3] = 14140, [4] = 16693, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][2] = { ["slot_name"] = "Neck", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1249058 } }, [1] = 1443, [2] = 18723, [3] = 13960, [4] = 13141, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][3] = { ["slot_name"] = "Shoulder", ["enhs"] = { }, [1] = 226951, [2] = 14139, [3] = 22405, [4] = 22234, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { }, [1] = 18510, [2] = 272413, [3] = 276072, [4] = 18389, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][4] = { ["slot_name"] = "Back", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20014 } }, [1] = 18510, [2] = 272413, [3] = 276072, [4] = 18389, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][5] = { ["slot_name"] = "Chest", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 20025 } }, [1] = 14154, [2] = 13346, [3] = 226945, [4] = 12462, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][6] = { ["slot_name"] = "Wrist", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 23802 } }, [1] = 226949, [2] = 13958, [3] = 16697, [4] = 254061, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 25079 } }, [1] = 226950, [2] = 12554, [3] = 18409, [4] = 14146, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][7] = { ["slot_name"] = "Hands", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 13948 } }, [1] = 226950, [2] = 12554, [3] = 18409, [4] = 14146, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][8] = { ["slot_name"] = "Waist", ["enhs"] = { }, [1] = 272394, [2] = 19047, [3] = 18327, [4] = 226948, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][9] = { ["slot_name"] = "Legs", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 15406 } }, [1] = 226946, [2] = 18386, [3] = 14137, [4] = 11841, [5] = -1, [6] = -1 }
-Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1254770 } }, [1] = 226952, [2] = 13282, [3] = 275609, [4] = 18507, [5] = -1, [6] = -1 }
+Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][10] = { ["slot_name"] = "Feet", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1328948 } }, [1] = 226952, [2] = 13282, [3] = 275609, [4] = 18507, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][11] = { ["slot_name"] = "Finger", ["enhs"] = { }, [1] = 272407, [2] = 22334, [3] = 13178, [4] = 275740, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][12] = { ["slot_name"] = "Trinket", ["enhs"] = { }, [1] = 18469, [2] = 11819, [3] = 11832, [4] = 12930, [5] = -1, [6] = -1 }
 Bistooltip_wh_bislists["Priest"]["Holy"]["P1"][13] = { ["slot_name"] = "Weapon", ["enhs"] = { [1] = { ["type"] = "spell", ["id"] = 1248757 } }, [1] = 13360, [2] = 22315, [3] = 276404, [4] = 18491, [5] = 812, [6] = 22394 }
