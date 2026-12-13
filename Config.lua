@@ -14,6 +14,12 @@ Bistooltip_source_to_name = {
 local icon_name = "BisTooltipIcon"
 local icon_registered = false
 
+-- Short phase labels for the tooltip's column header (the BiS list window
+-- dropdown keeps the full phase names).
+local phase_abbr = {
+    ["Pre-raid"] = "PR",
+}
+
 local function enableDataSource(data_source)
     if data_source == sources.wowtbc then
         Bistooltip_bislists = Bistooltip_wowtbc_bislists
@@ -30,7 +36,7 @@ local function enableDataSource(data_source)
     if Bistooltip_phases then
         for i, phase in ipairs(Bistooltip_phases) do
             if i ~= 1 then Bistooltip_phases_string = Bistooltip_phases_string .. "/" end
-            Bistooltip_phases_string = Bistooltip_phases_string .. phase
+            Bistooltip_phases_string = Bistooltip_phases_string .. (phase_abbr[phase] or phase)
         end
     end
 end
