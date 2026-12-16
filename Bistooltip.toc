@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16002
 ## Title: BiS-Tooltip
 ## Notes: v10.025. In game BiS lists and item tooltip enrichment.
 ## Author: Hellixoid
