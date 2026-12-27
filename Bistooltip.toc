@@ -1,9 +1,9 @@
 ## Interface: 16001
 ## Title: BiS-Tooltip
-## Notes: v10.030. In game BiS lists and item tooltip enrichment.
+## Notes: v10.031. In game BiS lists and item tooltip enrichment.
 ## Author: Hellixoid
 ## Author: Dweem
-## Version: 10.030
+## Version: 10.031
 ## SavedVariables: BisTooltipDB
 ## OptionalDeps:
 ## Category: Equipment

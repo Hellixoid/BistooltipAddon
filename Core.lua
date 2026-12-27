@@ -1,5 +1,5 @@
 BistooltipAddon = BistooltipAddon or {}
-BistooltipAddon.AddonNameAndVersion = "Bis-Tooltip v10.030"
+BistooltipAddon.AddonNameAndVersion = "Bis-Tooltip v10.031"
 
 Bistooltip_char_equipment = {}
 
